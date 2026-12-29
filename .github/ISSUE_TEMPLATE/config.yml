@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全漏洞私密报告
+    url: https://github.com/QuietValley-Studio/VidMelt-Releases/security/advisories/new
+    about: 请勿在公开 Issue 披露漏洞细节，使用私密漏洞报告。
+  - name: 官网产品页
+    url: https://quietvalley.website/vidmelt/
+    about: 查看 VidMelt 介绍、用户协议与隐私政策（官网手动下载按钮暂未开放）。
