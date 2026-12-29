@@ -2,14 +2,16 @@
 
 VidMelt 是一款 **Windows 桌面工具**，把你已在 tx视频 / aqy / yk / 芒果TV / 哔哩哔哩 电脑客户端中下载的**离线缓存**转成通用 MP4，方便在你自己的设备上本地观看。与 CheckinBuddy 使用同一 QuietValley 账号体系。
 
-**当前版本：1.0.35**（Windows 10 / 11 x64 安装版）
+**当前版本：1.0.37**（Windows 10 / 11 x64 安装版）
+
+> 1.0.37 更新：安装器卸载时不再递归删除用户自选安装目录内的其他文件；修复付款倒计时解析；正式版忽略测试钩子；非幂等请求不跨端点重试。1.0.36 修复问题反馈中截图之外的文件附件未提交的问题。
 
 ---
 
 ## 下载 Download
 
-- **GitHub 安装包直链（当前 v1.0.35）：** https://github.com/QuietValley-Studio/VidMelt-Releases/releases/download/v1.0.35/VidMelt-Setup-1.0.35.exe
-- **GitHub Releases（当前 v1.0.35 + 历史版本）：** https://github.com/QuietValley-Studio/VidMelt-Releases/releases
+- **GitHub 安装包直链（当前 v1.0.37）：** https://github.com/QuietValley-Studio/VidMelt-Releases/releases/download/v1.0.37/VidMelt-Setup-1.0.37.exe
+- **GitHub Releases（当前 v1.0.37 + 历史版本）：** https://github.com/QuietValley-Studio/VidMelt-Releases/releases
 - **官网下载页：** https://quietvalley.website/vidmelt/ （官网下载按钮暂未开放，开放前请使用上方 GitHub 直链）
 - **项目主页：** https://quietvalley.website/
 - **用户协议：** https://quietvalley.website/vidmelt/agreement.html
@@ -22,7 +24,7 @@ VidMelt 是一款 **Windows 桌面工具**，把你已在 tx视频 / aqy / yk / 
 - 系统需求：Windows 10 / 11（x64），双击安装（无需管理员），可与旧版本覆盖安装
 - 当前版本未签名，如出现 SmartScreen 提示请点「更多信息 → 仍要运行」
 - 进入软件会自动检查更新：新版客户端支持应用内直接下载并安装更新（SHA256 校验）；旧版客户端（如 v1.0.0）请手动下载上方安装包覆盖安装
-- 安装包 `VidMelt-Setup-1.0.35.exe`：51,633,378 字节，SHA256 `7d8497f62d39c79de23e7a4e6ad57dcb72470b291de8d611e9f5563c384bef20`
+- 安装包 `VidMelt-Setup-1.0.37.exe`：51,638,612 字节，SHA256 `a440f37ee712cc80c2e744aa5fc4c1955bcf9b22873b772687dd2fbad11aeaf5`
 
 ---
 
