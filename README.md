@@ -10,20 +10,19 @@ VidMelt 是一款 **Windows 桌面工具**，把你已在 tx视频 / aqy / yk / 
 
 ## 下载 Download
 
-- **GitHub 安装包直链（当前 v1.0）：** https://github.com/QuietValley-Studio/VidMelt-Releases/releases/download/v1.0/VidMelt-Setup-1.0.exe
-- **GitHub Releases（当前 v1.0）：** https://github.com/QuietValley-Studio/VidMelt-Releases/releases
-- **官网下载页：** https://quietvalley.website/vidmelt/ （官网下载按钮暂未开放，开放前请使用上方 GitHub 直链）
+- **官网产品页：** https://quietvalley.website/vidmelt/ （官网手动下载按钮暂未开放，开放时间以官网公告为准）
+- **GitHub Releases（当前 v1.0）：** https://github.com/QuietValley-Studio/VidMelt-Releases/releases （Release 资产供已有用户与内测手动更新使用）
 - **项目主页：** https://quietvalley.website/
 - **用户协议：** https://quietvalley.website/vidmelt/agreement.html
 - **隐私政策：** https://quietvalley.website/vidmelt/privacy.html
 
-> **下载渠道说明**：官网下载页、本 GitHub 仓库（README 直链 / Release 资产）为本软件官方下载渠道，请勿从其他非官方页面下载安装包。
+> **下载渠道说明**：本 GitHub 仓库 Releases 与官网应用内更新（`/v1/version?app=vidmelt`）为 VidMelt 官方发布渠道，两边提供同一版本、同一 SHA256 的安装包；官网手动下载按钮暂未开放。Releases 中保留各历史版本供回溯，仅最新发布的正式版本受支持，请勿从其他非官方页面下载安装包。
 
 ### Windows 安装包
 
 - 系统需求：Windows 10 / 11（x64），双击安装（无需管理员），可与旧版本覆盖安装
 - 当前版本未签名，如出现 SmartScreen 提示请点「更多信息 → 仍要运行」
-- 进入软件会自动检查更新：支持应用内直接下载并安装更新（SHA256 校验）；旧版客户端请手动下载上方安装包覆盖安装
+- 打开软件后会自动检查更新（启动时静默检查）：支持应用内直接下载并安装更新（SHA256 校验）；旧版客户端请手动下载 GitHub Releases 中的安装包覆盖安装
 - 安装包 `VidMelt-Setup-1.0.exe`：51,682,876 字节，SHA256 `937f5e9c8616db954d1dee9e70a61df1a56f4cade00d50948517c679e34a9969`
 
 ---
