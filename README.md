@@ -2,14 +2,14 @@
 
 VidMelt 是一款 **Windows 桌面工具**，把你已在 tx视频 / aqy / yk / 芒果TV / 哔哩哔哩 电脑客户端中下载的**离线缓存**转成通用 MP4，方便在你自己的设备上本地观看。与 CheckinBuddy 使用同一 QuietValley 账号体系。
 
-**当前版本：1.0.32**（Windows 10 / 11 x64 安装版）
+**当前版本：1.0.35**（Windows 10 / 11 x64 安装版）
 
 ---
 
 ## 下载 Download
 
-- **GitHub 安装包直链（当前 v1.0.32）：** https://github.com/QuietValley-Studio/VidMelt-Releases/releases/download/v1.0.32/VidMelt-Setup-1.0.32.exe
-- **GitHub Releases（当前 v1.0.32 + 历史 v1.0.0）：** https://github.com/QuietValley-Studio/VidMelt-Releases/releases
+- **GitHub 安装包直链（当前 v1.0.35）：** https://github.com/QuietValley-Studio/VidMelt-Releases/releases/download/v1.0.35/VidMelt-Setup-1.0.35.exe
+- **GitHub Releases（当前 v1.0.35 + 历史版本）：** https://github.com/QuietValley-Studio/VidMelt-Releases/releases
 - **官网下载页：** https://quietvalley.website/vidmelt/ （官网下载按钮暂未开放，开放前请使用上方 GitHub 直链）
 - **项目主页：** https://quietvalley.website/
 - **用户协议：** https://quietvalley.website/vidmelt/agreement.html
@@ -22,7 +22,7 @@ VidMelt 是一款 **Windows 桌面工具**，把你已在 tx视频 / aqy / yk / 
 - 系统需求：Windows 10 / 11（x64），双击安装（无需管理员），可与旧版本覆盖安装
 - 当前版本未签名，如出现 SmartScreen 提示请点「更多信息 → 仍要运行」
 - 进入软件会自动检查更新：新版客户端支持应用内直接下载并安装更新（SHA256 校验）；旧版客户端（如 v1.0.0）请手动下载上方安装包覆盖安装
-- 安装包 `VidMelt-Setup-1.0.32.exe`：44,735,373 字节，SHA256 `fd7f91cf325753ff9f730f84f6f81bd35a3ada1f5f9a12578191db7608614ccb`
+- 安装包 `VidMelt-Setup-1.0.35.exe`：51,633,378 字节，SHA256 `7d8497f62d39c79de23e7a4e6ad57dcb72470b291de8d611e9f5563c384bef20`
 
 ---
 
@@ -31,13 +31,15 @@ VidMelt 是一款 **Windows 桌面工具**，把你已在 tx视频 / aqy / yk / 
 - **五平台支持**：tx视频、aqy、yk、芒果TV、哔哩哔哩电脑客户端的离线缓存
 - **极速转换**：默认极速模式，整集几秒完成；也有兼容模式可选
 - **批量转换**：一次勾选多集，支持暂停/继续/停止、运行中加入队列/调整顺序，失败可单独重试
+- **多集同时转换**：极速模式下可同时转换 1～3 集（默认 2 集，可在转换设置中选择）
+- **队列管理**：支持勾选批量移出与清空队列
 - **自动识别剧集**：自动扫描缓存目录、识别剧集名称（联网识别可关闭），不完整的缓存会单独提示原因
 - **画质选择**：可选画质与分辨率（只降不升，不会超过原画）
 - **纯本地处理**：转换全程在本机完成，不上传视频内容
 - **账号互通**：与 CheckinBuddy 共用账号；新用户可获得试用天数（具体以软件内显示为准）
 - **购买与卡密**：应用内购买天数卡或永久卡（微信 / 支付宝），或用卡密激活
 - **到期提醒**：使用期限不足 3 天时客户端顶部提醒并提示续期
-- **问题反馈**：应用内置问题反馈入口，支持附截图
+- **问题反馈**：应用内置问题反馈入口，支持附截图以及其他附件（诊断包、日志、文档等）
 
 ---
 
@@ -51,6 +53,9 @@ VidMelt 是一款 **Windows 桌面工具**，把你已在 tx视频 / aqy / yk / 
 ---
 
 ## 常见问题 FAQ
+
+**Q：怎么查看当前已支持哪些平台版本？**
+A：在客户端点「已支持的版本」即可查看当前已安装版本与支持版本清单；版本不匹配时软件会自动回退并提示。
 
 **Q：识别到的剧集名字是乱码？**
 A：tx视频的在线播放缓存目录名不含标题信息，会显示为「未知剧集 + 短编号」；通过客户端「下载」的剧集可自动联网识别真实标题（结果本地缓存，失败后 6 小时内不重复请求；可在缓存位置下方取消勾选「联网识别剧集标题」关闭）。
