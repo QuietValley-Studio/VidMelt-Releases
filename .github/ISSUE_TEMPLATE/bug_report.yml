@@ -1,0 +1,59 @@
+name: Bug 反馈
+description: 报告客户端问题或异常现象（请勿包含账号密码、Token、订单号等敏感信息）
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请先确认已查看 README 的常见问题（也可在客户端内点「使用说明」查看图文说明），并**不要**在 Issue 中粘贴任何登录凭据、Token、订单号或手机号，也请勿上传受版权保护的视频文件。
+  - type: dropdown
+    id: client
+    attributes:
+      label: 涉及部分
+      options:
+        - Windows 桌面客户端
+        - 官网/下载页
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 客户端版本
+      placeholder: 例如 1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 涉及的平台（如适用）
+      options:
+        - tx视频
+        - aqy
+        - yk
+        - 芒果TV
+        - 哔哩哔哩
+        - 不适用
+  - type: textarea
+    id: what
+    attributes:
+      label: 问题描述
+      description: 发生了什么？你期望的结果是什么？
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 打开客户端并选择平台
+        2. 选择缓存目录并扫描剧集
+        3. 开始转换后出现……
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充信息
+      description: 系统版本、错误提示或截图（请勿粘贴凭据/个人信息；转换失败可在客户端「导出诊断」后附上诊断包，诊断包含日志与环境信息，不含视频内容）。
