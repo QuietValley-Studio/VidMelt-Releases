@@ -15,7 +15,7 @@ VidMelt 是一款 **Windows 桌面工具**，把你已在 tx视频 / aqy / yk / 
 ## 下载 Download
 
 - **官网产品页：** https://quietvalley.website/vidmelt/ （官网手动下载按钮暂未开放，开放时间以官网公告为准）
-- **GitHub Releases（当前 v1.0.4）：** https://github.com/QuietValley-Studio/VidMelt-Releases/releases/tag/v1.0.4 —  https://github.com/QuietValley-Studio/VidMelt-Releases/releases （Release 资产供已有用户与内测手动更新使用）
+- **GitHub Releases（当前 v1.0.4）：** https://github.com/QuietValley-Studio/VidMelt-Releases/releases/tag/v1.0.4 （Release 资产供已有用户与内测手动更新使用）
 - **项目主页：** https://quietvalley.website/
 - **用户协议：** https://quietvalley.website/vidmelt/agreement.html
 - **隐私政策：** https://quietvalley.website/vidmelt/privacy.html
