@@ -2,9 +2,9 @@
 
 VidMelt 是一款 **Windows 桌面工具**，把你已在 tx视频 / aqy / yk / 芒果TV / 哔哩哔哩 电脑客户端中下载的**离线缓存**转成通用 MP4，方便在你自己的设备上本地观看。与 CheckinBuddy 使用同一 QuietValley 账号体系。
 
-**当前版本：1.1**（Windows 10 / 11 x64 安装版）
+**当前版本：1.2**（Windows 10 / 11 x64 安装版）
 
-> 1.1 更新：下载分发统一改为**夸克网盘**（无需提取码）——官网手动下载、各视频软件指定安装包与「已支持的版本」弹窗均改为夸克网盘链接；「已支持的版本」按钮改为「夸克网盘下载」，移除提取码展示与倒计时跳转；各平台实测版本安装包已整理到夸克网盘（tx视频 11.196.5391.0 / aqy 14.12.5.10445 / yk 9.5.4.1001 / 芒果TV 8.0.12.0 / 哔哩哔哩 1.21.2）；其余能力与 1.0 一致：五平台缓存转换、极速/兼容模式、批量队列与并行转换、「预检测」逐项动态检测、试用限制、离线授权与安全加固等（完整能力见下方）。
+> 1.2 更新：修复 tx视频「预检测」与「推荐安装」提示版本仍取内置实测列表的问题——现统一跟随管理端「已支持的版本」配置（管理端改为 11.196.5391.0 后，预检测/转换报错推荐安装同步显示 11.196.5391.0；已安装的支持版本直接判为可转换）。1.1 起下载分发统一为夸克网盘（无需提取码）等改进保持。
 >
 > 试用说明：首次使用可按规定获得试用天数，试用期间仅支持**兼容模式**、最高 **720P** 清晰度、同时转换 **1 集**，激活卡密或购买天数后解除限制。
 
@@ -13,20 +13,20 @@ VidMelt 是一款 **Windows 桌面工具**，把你已在 tx视频 / aqy / yk / 
 ## 下载 Download
 
 - **官网产品页：** https://quietvalley.website/vidmelt/ （官网手动下载按钮暂未开放，开放时间以官网公告为准）
-- **GitHub Releases（当前 v1.1）：** https://github.com/QuietValley-Studio/VidMelt-Releases/releases/tag/v1.1 （Release 资产供已有用户与内测手动更新使用）
+- **GitHub Releases（当前 v1.2）：** https://github.com/QuietValley-Studio/VidMelt-Releases/releases/tag/v1.2 （Release 资产供已有用户与内测手动更新使用）
 - **夸克网盘（官网手动下载入口，按钮暂未开放）：** https://pan.quark.cn/s/2c8c778daa17 （无需提取码）
 - **项目主页：** https://quietvalley.website/
 - **用户协议：** https://quietvalley.website/vidmelt/agreement.html
 - **隐私政策：** https://quietvalley.website/vidmelt/privacy.html
 
-> **下载渠道说明**：本 GitHub 仓库 Releases 与官网应用内更新（`/v1/version?app=vidmelt`）为 VidMelt 官方发布渠道，两边提供同一版本、同一 SHA256 的安装包；官网手动下载按钮暂未开放。当前仅保留 1.1，请以本仓库 Releases 与官网应用内更新为准，请勿从其他非官方页面下载安装包。
+> **下载渠道说明**：本 GitHub 仓库 Releases 与官网应用内更新（`/v1/version?app=vidmelt`）为 VidMelt 官方发布渠道，两边提供同一版本、同一 SHA256 的安装包；官网手动下载按钮暂未开放。当前仅保留 1.2，请以本仓库 Releases 与官网应用内更新为准，请勿从其他非官方页面下载安装包。
 
 ### Windows 安装包
 
 - 系统需求：Windows 10 / 11（x64），双击安装（无需管理员），可与旧版本覆盖安装
 - 当前版本未签名，如出现 SmartScreen 提示请点「更多信息 → 仍要运行」
 - 打开软件后会自动检查更新（启动时静默检查）：支持应用内直接下载并安装更新（SHA256 校验）；旧版客户端请手动下载 GitHub Releases 中的安装包覆盖安装
-- 安装包 `VidMelt-Setup-1.1.exe`：47,784,377 字节，SHA256 `c7a5d9c3d1b9da9bbd0ad7aa573ec81a639f883eaae58c5060fc9822cb82953a`
+- 安装包 `VidMelt-Setup-1.2.exe`：47,792,297 字节，SHA256 `995d6d171337971f187aacee8fbd067f06fe247efb9b268c858767af670c31f5`
 
 ---
 
