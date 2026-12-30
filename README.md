@@ -2,9 +2,9 @@
 
 VidMelt 是一款 **Windows 桌面工具**，把你已在 tx视频 / aqy / yk / 芒果TV / 哔哩哔哩 电脑客户端中下载的**离线缓存**转成通用 MP4，方便在你自己的设备上本地观看。与 CheckinBuddy 使用同一 QuietValley 账号体系。
 
-**当前版本：1.2**（Windows 10 / 11 x64 安装版）
+**当前版本：1.3**（Windows 10 / 11 x64 安装版）
 
-> 1.2 更新：修复 tx视频「预检测」与「推荐安装」提示版本仍取内置实测列表的问题——现统一跟随管理端「已支持的版本」配置（管理端改为 11.196.5391.0 后，预检测/转换报错推荐安装同步显示 11.196.5391.0；已安装的支持版本直接判为可转换）。1.1 起下载分发统一为夸克网盘（无需提取码）等改进保持。
+> 1.3 更新：优化平台切换与转换队列——有转换任务进行中时，不能切换到其他视频平台（其他平台按钮禁用）；转换队列只显示当前选中平台的剧集，切换平台页签时原队列记录自动保留，切回后完整恢复。1.2 的预检测/推荐安装版本提示、1.1 起夸克网盘下载分发（无需提取码）等改进保持。
 >
 > 试用说明：首次使用可按规定获得试用天数，试用期间仅支持**兼容模式**、最高 **720P** 清晰度、同时转换 **1 集**，激活卡密或购买天数后解除限制。
 
@@ -13,20 +13,20 @@ VidMelt 是一款 **Windows 桌面工具**，把你已在 tx视频 / aqy / yk / 
 ## 下载 Download
 
 - **官网产品页：** https://quietvalley.website/vidmelt/ （官网手动下载按钮暂未开放，开放时间以官网公告为准）
-- **GitHub Releases（当前 v1.2）：** https://github.com/QuietValley-Studio/VidMelt-Releases/releases/tag/v1.2 （Release 资产供已有用户与内测手动更新使用）
+- **GitHub Releases（当前 v1.3）：** https://github.com/QuietValley-Studio/VidMelt-Releases/releases/tag/v1.3 （Release 资产供已有用户与内测手动更新使用）
 - **夸克网盘（官网手动下载入口，按钮暂未开放）：** https://pan.quark.cn/s/2c8c778daa17 （无需提取码）
 - **项目主页：** https://quietvalley.website/
 - **用户协议：** https://quietvalley.website/vidmelt/agreement.html
 - **隐私政策：** https://quietvalley.website/vidmelt/privacy.html
 
-> **下载渠道说明**：本 GitHub 仓库 Releases 与官网应用内更新（`/v1/version?app=vidmelt`）为 VidMelt 官方发布渠道，两边提供同一版本、同一 SHA256 的安装包；官网手动下载按钮暂未开放。当前仅保留 1.2，请以本仓库 Releases 与官网应用内更新为准，请勿从其他非官方页面下载安装包。
+> **下载渠道说明**：本 GitHub 仓库 Releases 与官网应用内更新（`/v1/version?app=vidmelt`）为 VidMelt 官方发布渠道，两边提供同一版本、同一 SHA256 的安装包；官网手动下载按钮暂未开放。当前仅保留 1.3，请以本仓库 Releases 与官网应用内更新为准，请勿从其他非官方页面下载安装包。
 
 ### Windows 安装包
 
 - 系统需求：Windows 10 / 11（x64），双击安装（无需管理员），可与旧版本覆盖安装
 - 当前版本未签名，如出现 SmartScreen 提示请点「更多信息 → 仍要运行」
 - 打开软件后会自动检查更新（启动时静默检查）：支持应用内直接下载并安装更新（SHA256 校验）；旧版客户端请手动下载 GitHub Releases 中的安装包覆盖安装
-- 安装包 `VidMelt-Setup-1.2.exe`：47,792,297 字节，SHA256 `995d6d171337971f187aacee8fbd067f06fe247efb9b268c858767af670c31f5`
+- 安装包 `VidMelt-Setup-1.3.exe`：47,792,626 字节，SHA256 `9e5660707b23377526d215225b52bfbf5064cc1df8fe2d926ab08b21372fed0a`
 
 ---
 
