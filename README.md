@@ -2,16 +2,18 @@
 
 VidMelt 是一款 **Windows 桌面工具**，把你已在 tx视频 / aqy / yk / 芒果TV / 哔哩哔哩 电脑客户端中下载的**离线缓存**转成通用 MP4，方便在你自己的设备上本地观看。与 CheckinBuddy 使用同一 QuietValley 账号体系。
 
-**当前版本：1.0.2**（Windows 10 / 11 x64 安装版）
+**当前版本：1.0.3**（Windows 10 / 11 x64 安装版）
 
-> 1.0.2 更新：离线授权加固（设备/账号绑定、时间回拨检测）；客户端核心模块原生编译与特征数据加密保护；服务端新增调用配额、活跃设备上限（默认 3 台）与多设备/多 IP 风控告警；试用输出限制 720P；输出文件写入匿名构建号标记；CA 证书链校验统一 fail-closed。
+> 1.0.3 更新：下载体验优化——官网落地页与客户端「已支持的版本」中的蓝奏云下载按钮，点击时会自动复制对应提取码，并弹出醒目提示展示提取码与 3 秒倒计时，倒计时结束后自动跳转/打开蓝奏云下载页面；提示中也可点「取消跳转」；其他细节优化。
+>
+> 1.0.2 更新（历史）：离线授权加固（设备/账号绑定、时间回拨检测）；客户端核心模块原生编译与特征数据加密保护；服务端新增调用配额、活跃设备上限（默认 3 台）与多设备/多 IP 风控告警；试用输出限制 720P；输出文件写入匿名构建号标记；CA 证书链校验统一 fail-closed。
 
 ---
 
 ## 下载 Download
 
 - **官网产品页：** https://quietvalley.website/vidmelt/ （官网手动下载按钮暂未开放，开放时间以官网公告为准）
-- **GitHub Releases（当前 v1.0.2）：** https://github.com/QuietValley-Studio/VidMelt-Releases/releases （Release 资产供已有用户与内测手动更新使用）
+- **GitHub Releases（当前 v1.0.3）：** https://github.com/QuietValley-Studio/VidMelt-Releases/releases （Release 资产供已有用户与内测手动更新使用）
 - **项目主页：** https://quietvalley.website/
 - **用户协议：** https://quietvalley.website/vidmelt/agreement.html
 - **隐私政策：** https://quietvalley.website/vidmelt/privacy.html
@@ -23,7 +25,7 @@ VidMelt 是一款 **Windows 桌面工具**，把你已在 tx视频 / aqy / yk / 
 - 系统需求：Windows 10 / 11（x64），双击安装（无需管理员），可与旧版本覆盖安装
 - 当前版本未签名，如出现 SmartScreen 提示请点「更多信息 → 仍要运行」
 - 打开软件后会自动检查更新（启动时静默检查）：支持应用内直接下载并安装更新（SHA256 校验）；旧版客户端请手动下载 GitHub Releases 中的安装包覆盖安装
-- 安装包 `VidMelt-Setup-1.0.2.exe`：54,631,968 字节，SHA256 `9cf2b112e387be4059283c814ce7f6e522f868909383871a47e65663064bed9b`
+- 安装包 `VidMelt-Setup-1.0.3.exe`：54,626,560 字节，SHA256 `eddf4256a69c116b6eda9ca5f6851521c495fb1ebb7d20e07c8f4c01c707a949`
 
 ---
 
