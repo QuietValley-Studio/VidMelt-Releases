@@ -2,9 +2,9 @@
 
 VidMelt 是一款 **Windows 桌面工具**，把你已在 tx视频 / aqy / yk / 芒果TV / 哔哩哔哩 电脑客户端中下载的**离线缓存**转成通用 MP4，方便在你自己的设备上本地观看。与 CheckinBuddy 使用同一 QuietValley 账号体系。
 
-**当前版本：1.3**（Windows 10 / 11 x64 安装版）
+**当前版本：1.4**（Windows 10 / 11 x64 安装版）
 
-> 1.3 更新：优化平台切换与转换队列——有转换任务进行中时，不能切换到其他视频平台（其他平台按钮禁用）；转换队列只显示当前选中平台的剧集，切换平台页签时原队列记录自动保留，切回后完整恢复。1.2 的预检测/推荐安装版本提示、1.1 起夸克网盘下载分发（无需提取码）等改进保持。
+> 1.4 更新：修复 yk 部分缓存极速模式转换失败的问题（分片跨段续包未完整解密导致数据损坏）；1.3 的转换中禁切平台与按平台队列保留、1.2 的预检测/推荐安装版本提示、1.1 起夸克网盘下载分发（无需提取码）等改进保持。
 >
 > 试用说明：首次使用可按规定获得试用天数，试用期间仅支持**兼容模式**、最高 **720P** 清晰度、同时转换 **1 集**，激活卡密或购买天数后解除限制。
 
@@ -13,20 +13,20 @@ VidMelt 是一款 **Windows 桌面工具**，把你已在 tx视频 / aqy / yk / 
 ## 下载 Download
 
 - **官网产品页：** https://quietvalley.website/vidmelt/ （官网手动下载按钮暂未开放，开放时间以官网公告为准）
-- **GitHub Releases（当前 v1.3）：** https://github.com/QuietValley-Studio/VidMelt-Releases/releases/tag/v1.3 （Release 资产供已有用户与内测手动更新使用）
+- **GitHub Releases（当前 v1.4）：** https://github.com/QuietValley-Studio/VidMelt-Releases/releases/tag/v1.4 （Release 资产供已有用户与内测手动更新使用）
 - **夸克网盘（官网手动下载入口，按钮暂未开放）：** https://pan.quark.cn/s/2c8c778daa17 （无需提取码）
 - **项目主页：** https://quietvalley.website/
 - **用户协议：** https://quietvalley.website/vidmelt/agreement.html
 - **隐私政策：** https://quietvalley.website/vidmelt/privacy.html
 
-> **下载渠道说明**：本 GitHub 仓库 Releases 与官网应用内更新（`/v1/version?app=vidmelt`）为 VidMelt 官方发布渠道，两边提供同一版本、同一 SHA256 的安装包；官网手动下载按钮暂未开放。当前仅保留 1.3，请以本仓库 Releases 与官网应用内更新为准，请勿从其他非官方页面下载安装包。
+> **下载渠道说明**：本 GitHub 仓库 Releases 与官网应用内更新（`/v1/version?app=vidmelt`）为 VidMelt 官方发布渠道，两边提供同一版本、同一 SHA256 的安装包；官网手动下载按钮暂未开放。当前仅保留 1.4，请以本仓库 Releases 与官网应用内更新为准，请勿从其他非官方页面下载安装包。
 
 ### Windows 安装包
 
 - 系统需求：Windows 10 / 11（x64），双击安装（无需管理员），可与旧版本覆盖安装
 - 当前版本未签名，如出现 SmartScreen 提示请点「更多信息 → 仍要运行」
 - 打开软件后会自动检查更新（启动时静默检查）：支持应用内直接下载并安装更新（SHA256 校验）；旧版客户端请手动下载 GitHub Releases 中的安装包覆盖安装
-- 安装包 `VidMelt-Setup-1.3.exe`：47,792,626 字节，SHA256 `9e5660707b23377526d215225b52bfbf5064cc1df8fe2d926ab08b21372fed0a`
+- 安装包 `VidMelt-Setup-1.4.exe`：47,809,235 字节，SHA256 `98b1f0b59a98be7531ce6e1d1828a4e3d2a5c2ee142e82d065e65e929dae4523`
 
 ---
 
