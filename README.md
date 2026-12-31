@@ -2,9 +2,9 @@
 
 VidMelt 是一款 **Windows 桌面工具**，把你已在 tx视频 / aqy / yk / 芒果TV / 哔哩哔哩 电脑客户端中下载的**离线缓存**转成通用 MP4，方便在你自己的设备上本地观看。与 CheckinBuddy 使用同一 QuietValley 账号体系。
 
-**当前版本：1.7**（Windows 10 / 11 x64 安装版）
+**当前版本：1.8**（Windows 10 / 11 x64 安装版）
 
-> 1.7 更新：继续修复 yk 部分缓存极速模式转换失败（PES 末尾不足 16 字节数据被错误处理导致音频帧头损坏）。1.6 的队列详情列/状态文案精简、1.5 的转换中可切平台与多平台队列、1.4 的 yk 跨分片解密修复等改进保持。
+> 1.8 更新：检查更新窗口新增「网盘下载」按钮并排在「官网下载」按钮前面（夸克网盘优先）；应用内自动更新维持走官网下载安装。1.7 的 yk 部分缓存转换失败修复、1.6 的队列详情列/状态文案精简、1.5 的转换中可切平台与多平台队列等改进保持。
 >
 > 试用说明：首次使用可按规定获得试用天数，试用期间仅支持**兼容模式**、最高 **720P** 清晰度、同时转换 **1 集**，激活卡密或购买天数后解除限制。
 
@@ -13,20 +13,20 @@ VidMelt 是一款 **Windows 桌面工具**，把你已在 tx视频 / aqy / yk / 
 ## 下载 Download
 
 - **官网产品页：** https://quietvalley.website/vidmelt/ （官网手动下载按钮暂未开放，开放时间以官网公告为准）
-- **GitHub Releases（当前 v1.7）：** https://github.com/QuietValley-Studio/VidMelt-Releases/releases/tag/v1.7 （Release 资产供已有用户与内测手动更新使用）
+- **GitHub Releases（当前 v1.8）：** https://github.com/QuietValley-Studio/VidMelt-Releases/releases/tag/v1.8 （Release 资产供已有用户与内测手动更新使用）
 - **夸克网盘（官网手动下载入口，按钮暂未开放）：** https://pan.quark.cn/s/2c8c778daa17 （无需提取码）
 - **项目主页：** https://quietvalley.website/
 - **用户协议：** https://quietvalley.website/vidmelt/agreement.html
 - **隐私政策：** https://quietvalley.website/vidmelt/privacy.html
 
-> **下载渠道说明**：本 GitHub 仓库 Releases 与官网应用内更新（`/v1/version?app=vidmelt`）为 VidMelt 官方发布渠道，两边提供同一版本、同一 SHA256 的安装包；官网手动下载按钮暂未开放。当前仅保留 1.7，请以本仓库 Releases 与官网应用内更新为准，请勿从其他非官方页面下载安装包。
+> **下载渠道说明**：本 GitHub 仓库 Releases 与官网应用内更新（`/v1/version?app=vidmelt`）为 VidMelt 官方发布渠道，两边提供同一版本、同一 SHA256 的安装包；官网手动下载按钮暂未开放。当前仅保留 1.8，请以本仓库 Releases 与官网应用内更新为准，请勿从其他非官方页面下载安装包。
 
 ### Windows 安装包
 
 - 系统需求：Windows 10 / 11（x64），双击安装（无需管理员），可与旧版本覆盖安装
 - 当前版本未签名，如出现 SmartScreen 提示请点「更多信息 → 仍要运行」
 - 打开软件后会自动检查更新（启动时静默检查）：支持应用内直接下载并安装更新（SHA256 校验）；旧版客户端请手动下载 GitHub Releases 中的安装包覆盖安装
-- 安装包 `VidMelt-Setup-1.7.exe`：47,803,897 字节，SHA256 `36e4856d39e3d97075bfe9cae2bfa5cda2b1e84369f8557a6771ea3643cba7eb`
+- 安装包 `VidMelt-Setup-1.8.exe`：47,814,327 字节，SHA256 `401d9dc6fdc257b239efbef7dea88b285cc036ffcafd88acff9f489004669c94`
 
 ---
 
